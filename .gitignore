@@ -1,0 +1,9 @@
+node_modules/
+dist/
+build/
+.env
+**/.env
+*.db
+supportiq.db
+*.log
+.DS_Store
